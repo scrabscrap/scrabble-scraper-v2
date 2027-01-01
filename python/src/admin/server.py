@@ -19,12 +19,12 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 from __future__ import annotations
 
 import base64
-from collections import deque
 import json
 import logging
 import os
 import platform
 import subprocess
+from collections import deque
 from contextlib import suppress
 from datetime import datetime
 from pathlib import Path
@@ -34,7 +34,8 @@ from time import sleep
 import cv2
 import psutil
 from flask import Flask, abort, make_response, redirect, render_template, request, send_file, send_from_directory, url_for
-from flask_sock import ConnectionClosed, Sock, Server
+from flask_sock import Sock
+from simple_websocket import ConnectionClosed, Server
 from werkzeug.serving import make_server
 
 from admin.checks import admin_test_bp
